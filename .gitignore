@@ -1,5 +1,8 @@
-venv/
+.venv/
 __pycache__/
 *.pyc
+/data/*.csv
+models/
+*.sqlite3
+.ipynb_checkpoints/
 .DS_Store
-.idea/
